@@ -1,15 +1,15 @@
-# Login and manage users
+# Login
 
-Set up a new project
+# Manage users and projects
 
-Plan donations
+# Plan donations
 
-Manage donations
+# Manage donations
 
-Plan expenses
+# Plan expenses
 
-Book in the general ledger
+# Book in the general ledger
 
-Monitor and control
+# Monitor and control
 
-Engage donators
+# Engage donators
